@@ -1,0 +1,7 @@
+fastapi==0.168.1
+uvicorn==0.57.0
+pydantic==2.14.4
+httpx==0.29.0
+python-multipart==0.0.34
+pypdfium2==5.15.2
+pillow==13.0.0

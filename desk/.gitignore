@@ -1,0 +1,10 @@
+tmp/
+data/
+frontend/node_modules/
+.venv/
+build/
+dist/
+
+# Local notes and configuration
+/*演示.md
+.env.*
